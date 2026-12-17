@@ -23,37 +23,19 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--bra
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <clipPath id="mk-clip"><circle cx="60" cy="60" r="51"/></clipPath>
-    <symbol id="mark" viewBox="0 0 120 120">
-      <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.6"/>
-      <circle cx="60" cy="60" r="51" fill="#0C2B3A"/>
-      <g clip-path="url(#mk-clip)" fill="none" stroke-linecap="round">
-        <path d="M-20 66 q20 -13 40 0 t40 0 t40 0 t40 0" stroke="#EDE7D6" stroke-width="2.2"/>
-        <path d="M-20 80 q20 -10 40 0 t40 0 t40 0 t40 0" stroke="#8FB8B5" stroke-width="1.8"/>
-        <path d="M-20 93 q20 -7 40 0 t40 0 t40 0 t40 0" stroke="#4F8A92" stroke-width="1.4"/>
-        <path d="M-20 105 q20 -4 40 0 t40 0 t40 0 t40 0" stroke="#2F6571" stroke-width="1.1"/>
-      </g>
-      <circle cx="79" cy="38" r="8" fill="#B8935A"/>
-    </symbol>
-  </defs>
-</svg>
-
 <!-- HEADER + HERO -->
 <style>
 .hero{position:relative;background:var(--ink);color:#EDE7D6;overflow:hidden}
 .hero .waves{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
 .nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#EDE7D6}
-.brand svg{width:46px;height:46px;color:#EDE7D6;flex:none}
 .brand .nm{font:600 26px/1 var(--display);letter-spacing:.01em}
 .brand .nm i{font-weight:500;color:var(--glass)}
 .brand .sub{display:block;font:500 9.5px/1 var(--body);letter-spacing:.38em;text-transform:uppercase;color:var(--brass-lt);margin-top:6px}
 .links{display:flex;gap:26px;flex-wrap:wrap}
 .links a{font-size:14px;letter-spacing:.04em;text-decoration:none;color:#CFD9D5;padding:4px 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
 .links a:hover{color:#fff;border-color:var(--brass-lt)}
-.hero-body{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:72px 0 96px}
+.hero-body{position:relative;display:grid;grid-template-columns:1fr;max-width:820px;padding:72px 0 96px}
 .hero h1{font-size:clamp(42px,6.2vw,80px);font-weight:500;color:#F6F2E7}
 .hero h1 em{font-style:italic;color:var(--glass)}
 .hero p.lead{max-width:30em;margin:26px 0 34px;font-size:19px;color:#C7D3CF}
@@ -61,10 +43,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--bra
 .btn{display:inline-block;padding:13px 24px;font:600 14px/1 var(--body);letter-spacing:.06em;text-decoration:none;border:1px solid var(--brass-lt);color:#F6F2E7;transition:background .2s,color .2s}
 .btn.solid{background:var(--brass-lt);color:var(--ink)}
 .btn:hover{background:#F6F2E7;color:var(--ink);border-color:#F6F2E7}
-.hero-mark{justify-self:center;width:min(100%,300px);color:#EDE7D6}
-.hero-mark svg{width:100%;height:auto;display:block}
-.hero-mark svg circle:first-child{stroke:var(--brass-lt)}
-@media(max-width:800px){.hero-body{grid-template-columns:1fr;padding:40px 0 64px}.hero-mark{width:150px;order:-1;justify-self:start}}
+@media(max-width:800px){.hero-body{padding:40px 0 64px}}
 </style>
 <header class="hero" id="top">
   <svg class="waves" aria-hidden="true" preserveAspectRatio="none">
@@ -77,7 +56,6 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--bra
   <div class="wrap">
     <nav class="nav" aria-label="Primary">
       <a class="brand" href="#top" aria-label="BlueLife Consulting home">
-        <svg aria-hidden="true"><use href="#mark"/></svg>
         <span><span class="nm">Blue<i>Life</i></span><span class="sub">Consulting</span></span>
       </a>
       <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#record">Record</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div>
@@ -89,7 +67,6 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--bra
         <p class="lead">Dr. Kathryn Mengerink advises governments, foundations and conservation trusts on environmental policy, legal frameworks, conservation finance and the partnerships that turn commitments into protection, on land and at sea.</p>
         <div class="cta"><a class="btn solid" href="#contact">Start a conversation</a><a class="btn" href="#record">See the record</a></div>
       </div>
-      <div class="hero-mark"><svg role="img" aria-label="BlueLife mark: wave contours beneath a brass moon"><use href="#mark"/></svg></div>
     </div>
   </div>
 </header>
@@ -254,7 +231,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--bra
 .card dd:last-child{margin-bottom:0}.card a{text-decoration:none;border-bottom:1px solid var(--glass)}.card a:hover{border-color:#fff}
 footer{background:var(--ink);color:#8FA6A6;font-size:13.5px;padding:26px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-footer .b{display:flex;align-items:center;gap:10px;color:#C7D3CF}footer svg{width:26px;height:26px;color:#C9A56B}
+footer .b{color:#C7D3CF}
 @media(max-width:800px){.contact .wrap{grid-template-columns:1fr;gap:32px}.contact{padding:56px 0}}
 </style>
 <section class="contact" id="contact">
@@ -270,7 +247,7 @@ footer .b{display:flex;align-items:center;gap:10px;color:#C7D3CF}footer svg{widt
 </section>
 <footer>
   <div class="wrap">
-    <span class="b"><svg aria-hidden="true"><use href="#mark"/></svg>BlueLife Consulting</span>
+    <span class="b">BlueLife Consulting</span>
     <span>Science, law and policy for a living planet · © 2026</span>
   </div>
 </footer>
