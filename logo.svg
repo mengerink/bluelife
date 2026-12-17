@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="480" height="480" role="img" aria-label="BlueLife Consulting mark">
+  <defs><clipPath id="c"><circle cx="60" cy="60" r="51"/></clipPath></defs>
+  <circle cx="60" cy="60" r="57" fill="none" stroke="#0C2B3A" stroke-width="1.6"/>
+  <circle cx="60" cy="60" r="51" fill="#0C2B3A"/>
+  <g clip-path="url(#c)" fill="none" stroke-linecap="round">
+    <path d="M-20 66 q20 -13 40 0 t40 0 t40 0 t40 0" stroke="#EDE7D6" stroke-width="2.2"/>
+    <path d="M-20 80 q20 -10 40 0 t40 0 t40 0 t40 0" stroke="#8FB8B5" stroke-width="1.8"/>
+    <path d="M-20 93 q20 -7 40 0 t40 0 t40 0 t40 0" stroke="#4F8A92" stroke-width="1.4"/>
+    <path d="M-20 105 q20 -4 40 0 t40 0 t40 0 t40 0" stroke="#2F6571" stroke-width="1.1"/>
+  </g>
+  <circle cx="79" cy="38" r="8" fill="#B8935A"/>
+</svg>

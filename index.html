@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueLife Consulting</title>
+<meta name="claude:search" content="Website for BlueLife Consulting, a one-person science, law and policy consultancy led by Kathryn Mengerink, JD, PhD. Navy and sea-glass palette with a brass accent, serif display type, a wave-contour logo. Sections cover services, selected record, writing and press, credentials and contact. Resembles a boutique advisory firm site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: dark navy opening with contour-line water, then quiet pale sections ruled like a monograph. */
+:root{--ink:#0C2B3A;--deep:#1F5F6B;--glass:#8FB8B5;--paper:#F3F5F2;--brass:#9A7640;--brass-lt:#C9A56B;--mute:#4B6068;--rule:#D3DBD7;
+--display:"Cormorant Garamond",Georgia,"Times New Roman",serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.eyebrow{font:600 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="mk-clip"><circle cx="60" cy="60" r="51"/></clipPath>
+    <symbol id="mark" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="60" cy="60" r="51" fill="#0C2B3A"/>
+      <g clip-path="url(#mk-clip)" fill="none" stroke-linecap="round">
+        <path d="M-20 66 q20 -13 40 0 t40 0 t40 0 t40 0" stroke="#EDE7D6" stroke-width="2.2"/>
+        <path d="M-20 80 q20 -10 40 0 t40 0 t40 0 t40 0" stroke="#8FB8B5" stroke-width="1.8"/>
+        <path d="M-20 93 q20 -7 40 0 t40 0 t40 0 t40 0" stroke="#4F8A92" stroke-width="1.4"/>
+        <path d="M-20 105 q20 -4 40 0 t40 0 t40 0 t40 0" stroke="#2F6571" stroke-width="1.1"/>
+      </g>
+      <circle cx="79" cy="38" r="8" fill="#B8935A"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- HEADER + HERO -->
+<style>
+.hero{position:relative;background:var(--ink);color:#EDE7D6;overflow:hidden}
+.hero .waves{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#EDE7D6}
+.brand svg{width:46px;height:46px;color:#EDE7D6;flex:none}
+.brand .nm{font:600 26px/1 var(--display);letter-spacing:.01em}
+.brand .nm i{font-weight:500;color:var(--glass)}
+.brand .sub{display:block;font:500 9.5px/1 var(--body);letter-spacing:.38em;text-transform:uppercase;color:var(--brass-lt);margin-top:6px}
+.links{display:flex;gap:26px;flex-wrap:wrap}
+.links a{font-size:14px;letter-spacing:.04em;text-decoration:none;color:#CFD9D5;padding:4px 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.links a:hover{color:#fff;border-color:var(--brass-lt)}
+.hero-body{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:72px 0 96px}
+.hero h1{font-size:clamp(42px,6.2vw,80px);font-weight:500;color:#F6F2E7}
+.hero h1 em{font-style:italic;color:var(--glass)}
+.hero p.lead{max-width:30em;margin:26px 0 34px;font-size:19px;color:#C7D3CF}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;font:600 14px/1 var(--body);letter-spacing:.06em;text-decoration:none;border:1px solid var(--brass-lt);color:#F6F2E7;transition:background .2s,color .2s}
+.btn.solid{background:var(--brass-lt);color:var(--ink)}
+.btn:hover{background:#F6F2E7;color:var(--ink);border-color:#F6F2E7}
+.hero-mark{justify-self:center;width:min(100%,300px);color:#EDE7D6}
+.hero-mark svg{width:100%;height:auto;display:block}
+.hero-mark svg circle:first-child{stroke:var(--brass-lt)}
+@media(max-width:800px){.hero-body{grid-template-columns:1fr;padding:40px 0 64px}.hero-mark{width:150px;order:-1;justify-self:start}}
+</style>
+<header class="hero" id="top">
+  <svg class="waves" aria-hidden="true" preserveAspectRatio="none">
+    <defs><pattern id="wv" width="160" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 17 q20 -10 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#2F6571" stroke-width="1"/></pattern>
+      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff"/></linearGradient>
+      <mask id="m"><rect width="100%" height="100%" fill="url(#fade)"/></mask></defs>
+    <rect width="100%" height="100%" fill="url(#wv)" mask="url(#m)"/>
+  </svg>
+  <div class="wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="BlueLife Consulting home">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span><span class="nm">Blue<i>Life</i></span><span class="sub">Consulting</span></span>
+      </a>
+      <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#record">Record</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hero-body">
+      <div>
+        <div class="eyebrow" style="color:var(--brass-lt)">Science · Law · Policy · Partnerships</div>
+        <h1 style="margin-top:20px">Science, law and policy for a <em>living</em> planet.</h1>
+        <p class="lead">Dr. Kathryn Mengerink advises governments, foundations and conservation trusts on environmental policy, legal frameworks, conservation finance and the partnerships that turn commitments into protection, on land and at sea.</p>
+        <div class="cta"><a class="btn solid" href="#contact">Start a conversation</a><a class="btn" href="#record">See the record</a></div>
+      </div>
+      <div class="hero-mark"><svg role="img" aria-label="BlueLife mark: wave contours beneath a brass moon"><use href="#mark"/></svg></div>
+    </div>
+  </div>
+</header>
+
+<!-- STATS + ABOUT -->
+<style>
+.facts{background:#fff;border-bottom:1px solid var(--rule)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:28px 20px 26px 0}
+.fact+.fact{padding-left:24px;border-left:1px solid var(--rule)}
+.fact b{display:block;font:500 40px/1 var(--display);color:var(--deep)}
+.fact span{display:block;margin-top:8px;font-size:13.5px;line-height:1.4;color:var(--mute)}
+@media(max-width:760px){.facts .wrap{grid-template-columns:1fr 1fr}.fact:nth-child(3){border-left:0;padding-left:0}.fact:nth-child(n+3){border-top:1px solid var(--rule)}}
+.about{padding:88px 0}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.about h2{font-size:clamp(32px,4vw,48px);margin-top:16px}
+.about p{margin:0 0 18px;max-width:38em}
+.about p.pull{font:italic 500 24px/1.4 var(--display);color:var(--deep);border-left:2px solid var(--brass);padding-left:20px;margin-top:28px}
+@media(max-width:800px){.about .wrap{grid-template-columns:1fr;gap:24px}.about{padding:56px 0}}
+</style>
+<section class="facts" aria-label="At a glance">
+  <div class="wrap">
+    <div class="fact"><b>JD · PhD</b><span>Berkeley Law and Scripps Institution of Oceanography</span></div>
+    <div class="fact"><b>9½ years</b><span>Executive Director, Waitt Institute (2016–2025)</span></div>
+    <div class="fact"><b>11 years</b><span>Founded and directed the Environmental Law Institute's Ocean Program</span></div>
+    <div class="fact"><b>8 years</b><span>Lecturer and advisor, Scripps graduate programs</span></div>
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="wrap">
+    <div><div class="eyebrow">About</div><h2>Science, law and policy, held in one hand.</h2></div>
+    <div>
+      <p>Kathryn Mengerink trained first as a marine biologist, with a PhD from Scripps Institution of Oceanography, then as an environmental lawyer, with a JD from UC Berkeley. Her career has stayed at the point where those disciplines meet.</p>
+      <p>At the Environmental Law Institute she founded the Ocean Program and led legal and policy analysis for U.S. and international frameworks. At the Waitt Institute she spent nearly a decade as Executive Director, building a team that worked with island and coastal governments across the Atlantic, Caribbean, Indian and Pacific regions on marine spatial planning, marine protection, sustainable fisheries and blue economy strategy.</p>
+      <p>She has negotiated with ministers and heads of government, raised philanthropic support, taught ocean law and governance to graduate students, and written in <i>Science</i> on stewardship of the deep ocean. BlueLife Consulting brings that range to a smaller number of engagements, where senior judgment matters most.</p>
+      <p class="pull">Commitments become protection only when the law, the science and the people who live beside the sea all point the same way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<style>
+.services{background:var(--ink);color:#E4EAE6;padding:88px 0}
+.services h2{font-size:clamp(32px,4vw,48px);color:#F6F2E7;margin:16px 0 14px;max-width:16em}
+.services .intro{max-width:36em;color:#A9BBB6;margin:0 0 52px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#264656;border:1px solid #264656}
+.svc{background:var(--ink);padding:32px 28px 34px}
+.svc .n{font:italic 500 20px/1 var(--display);color:var(--brass-lt)}
+.svc h3{font-size:25px;color:#F6F2E7;margin:14px 0 10px}
+.svc p{margin:0;font-size:15.5px;line-height:1.6;color:#A9BBB6}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid{grid-template-columns:1fr}.services{padding:56px 0}}
+</style>
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--brass-lt)">Services</div>
+    <h2>Six ways to work together.</h2>
+    <p class="intro">Engagements run from a single legal review to a multi-year advisory seat. Each is scoped to the decision in front of you.</p>
+    <div class="grid">
+      <article class="svc"><div class="n">i</div><h3>Conservation policy and spatial planning</h3><p>Design and review of marine and terrestrial plans, protected area networks and 30×30 pathways, grounded in science and community consultation.</p></article>
+      <article class="svc"><div class="n">ii</div><h3>Ocean law and legislative drafting</h3><p>Legal and institutional analysis, regulation and legislation drafting, and guidance on how domestic law meets international ocean law and governance.</p></article>
+      <article class="svc"><div class="n">iii</div><h3>Philanthropy and climate finance</h3><p>Strategy for funders and trusts: program design, small grant facilities, climate and conservation finance, learning agendas and the case for support that secures significant funding.</p></article>
+      <article class="svc"><div class="n">iv</div><h3>Government and partner engagement</h3><p>Counsel for delegations and organizations working with ministers, senior officials and multilateral forums, and for alliances across government, NGOs, academia and industry.</p></article>
+      <article class="svc"><div class="n">v</div><h3>Capacity building and training</h3><p>Curricula, workshops and learning networks that strengthen legal and institutional capacity, drawn from eight years of graduate teaching.</p></article>
+      <article class="svc"><div class="n">vi</div><h3>Executive advice and governance</h3><p>Advisory board service, organizational strategy and leadership coaching for conservation executives building high-performing teams.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- RECORD -->
+<style>
+.record{padding:88px 0}
+.record h2{font-size:clamp(32px,4vw,48px);margin:16px 0 48px}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.tl li{display:grid;grid-template-columns:120px 1fr;gap:32px;padding:30px 0;border-bottom:1px solid var(--rule)}
+.tl .yr{font:500 34px/1 var(--display);color:var(--brass)}
+.tl h3{font-size:27px;margin:0 0 8px}
+.tl p{margin:0 0 10px;max-width:42em;color:#2B4552}
+.tl a.src{font-size:13.5px;font-weight:600;letter-spacing:.04em;color:var(--deep);text-decoration:none;border-bottom:1px solid var(--glass)}
+.tl a.src:hover{border-color:var(--deep)}
+@media(max-width:640px){.tl li{grid-template-columns:1fr;gap:8px}.record{padding:56px 0}}
+</style>
+<section class="record" id="record">
+  <div class="wrap">
+    <div class="eyebrow">Selected record</div>
+    <h2>Results that became law, and protection.</h2>
+    <ol class="tl">
+      <li><div class="yr">2025</div><div>
+        <h3>Samoa adopts a binding marine spatial plan</h3>
+        <p>Samoa legally protected 30% of its ocean through nine new protected areas and committed to sustainable management of all of it. Developed with Conservation International and the Waitt Institute, which Kathryn led as Executive Director. The Waitt Foundation then pledged up to US$2.5 million for implementation.</p>
+        <a class="src" href="https://www.waittinstitute.org/post/samoa-legally-protects-30-of-its-ocean" target="_blank" rel="noopener">Waitt Institute announcement</a> · <a class="src" href="https://news.mongabay.com/2025/06/samoas-new-marine-spatial-plan-protects-30-of-the-countrys-ocean/" target="_blank" rel="noopener">Mongabay report</a></div></li>
+      <li><div class="yr">2025</div><div>
+        <h3>Blue Prosperity Leaders Forum, UN Ocean Conference</h3>
+        <p>Convened more than 40 government officials, technical experts and philanthropic partners in Nice to share how governments are putting marine protection into practice, with Kathryn among the featured speakers.</p>
+        <a class="src" href="https://www.waittinstitute.org/post/blue-prosperity-leaders-forum-showcases-bold-government-action-at-united-nations-ocean-conference" target="_blank" rel="noopener">Forum summary</a></div></li>
+      <li><div class="yr">2021</div><div>
+        <h3>Blue Prosperity Fiji</h3>
+        <p>Signed a partnership with Fiji's Ministries of Economy, Fisheries and Environment to support protection of 30% of Fiji's waters and sustainable management of all of them. The program later supported the largest coral reef survey in the nation's history, carried out with Scripps.</p>
+        <a class="src" href="https://www.blueprosperity.org/post/fiji-ocean" target="_blank" rel="noopener">Launch announcement</a></div></li>
+      <li><div class="yr">2014</div><div>
+        <h3>Barbuda signs landmark ocean regulations</h3>
+        <p>After 17 months of community consultation and research, the Barbuda Council enacted zoning, fisheries rules and a network of marine sanctuaries. Kathryn's team at the Environmental Law Institute led the legal analysis and drafting, and she co-authored the peer-reviewed case study in <i>Marine Policy</i>.</p>
+        <a class="src" href="https://www.eli.org/news/antigua-and-barbuda-sign-landmark-ocean-management-regulations" target="_blank" rel="noopener">ELI news release</a> · <a class="src" href="https://repository.library.noaa.gov/view/noaa/37466" target="_blank" rel="noopener">Case study</a></div></li>
+      <li><div class="yr">2014</div><div>
+        <h3>Lead author, <i>A Call for Deep-Ocean Stewardship</i></h3>
+        <p>A <i>Science</i> Policy Forum with twelve co-authors urging protection of the deep ocean before industrial-scale exploitation begins. It has been cited more than 200 times.</p>
+        <a class="src" href="https://doi.org/10.1126/science.1251458" target="_blank" rel="noopener">Read in Science</a> · <a class="src" href="https://scripps.ucsd.edu/news/half-planet-grabs-call-deep-ocean-stewardship" target="_blank" rel="noopener">Scripps coverage</a></div></li>
+      <li><div class="yr">2006</div><div>
+        <h3>Founded the Ocean Program, Environmental Law Institute</h3>
+        <p>Built the program from the start and directed it for a decade, producing legal, policy and institutional analyses for U.S. and international frameworks and capacity-building programs in developed and developing countries.</p>
+        <a class="src" href="https://www.eli.org/bios/kathryn-j-mengerink" target="_blank" rel="noopener">ELI profile</a></div></li>
+      <li><div class="yr">Now</div><div>
+        <h3>Micronesia Conservation Trust and Citizens of the Sea</h3>
+        <p>Senior law and policy consultant to the Trust on small grant facilities in the Federated States of Micronesia, Palau and the Marshall Islands under Resilient Communities Micronesia, and on a Policy and Law Learning Network for the region. Member of the Science Advisory Board of Citizens of the Sea.</p>
+        <a class="src" href="https://www.greenclimate.fund/node/15477" target="_blank" rel="noopener">About the small grant facilities</a></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- WRITING -->
+<style>
+.writing{background:#fff;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:80px 0}
+.writing h2{font-size:clamp(30px,3.6vw,42px);margin:16px 0 36px}
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.ref{display:block;padding:20px 0;border-top:1px solid var(--rule);text-decoration:none}
+.ref small{display:block;font:600 11.5px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin-bottom:9px}
+.ref span{font:500 22px/1.25 var(--display);color:var(--ink);transition:color .2s}
+.ref:hover span{color:var(--deep);text-decoration:underline;text-decoration-color:var(--glass);text-underline-offset:4px}
+@media(max-width:700px){.refs{grid-template-columns:1fr}.writing{padding:56px 0}}
+</style>
+<section class="writing" id="writing">
+  <div class="wrap">
+    <div class="eyebrow">Writing and press</div>
+    <h2>Further reading</h2>
+    <div class="refs">
+      <a class="ref" href="https://doi.org/10.1126/science.1251458" target="_blank" rel="noopener"><small>Science · 2014</small><span>A Call for Deep-Ocean Stewardship</span></a>
+      <a class="ref" href="https://repository.library.noaa.gov/view/noaa/37466" target="_blank" rel="noopener"><small>Marine Policy</small><span>Marine Spatial Planning in Barbuda: A Social, Ecological, Geographic, and Legal Case Study</span></a>
+      <a class="ref" href="https://www.ocean.si.edu/node/107169" target="_blank" rel="noopener"><small>Smithsonian Ocean</small><span>The Blue Halo: Barbuda and Beyond</span></a>
+      <a class="ref" href="https://www.conservation.org/press/government-of-samoa-secures-usd-25-million-to-protect-samoas-ocean-" target="_blank" rel="noopener"><small>Conservation International · 2026</small><span>Government of Samoa Secures US$2.5 Million to Protect Samoa's Ocean</span></a>
+      <a class="ref" href="https://oceanographicmagazine.com/news/samoa-protects-30-of-its-ocean-with-new-marine-spatia" target="_blank" rel="noopener"><small>Oceanographic Magazine · 2025</small><span>Samoa protects 30% of its ocean with new marine spatial plan</span></a>
+      <a class="ref" href="https://www.blueprosperity.org/" target="_blank" rel="noopener"><small>Blue Prosperity Coalition</small><span>Partnerships with the Azores, Bermuda, Micronesia, Fiji, Maldives, Samoa, Tonga and Vanuatu</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<style>
+.cred{padding:80px 0}
+.cred .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.cred h2{font-size:clamp(30px,3.6vw,42px);margin-top:16px}
+.deg{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.deg div{border-top:2px solid var(--brass);padding-top:14px}
+.deg b{display:block;font:500 26px/1.15 var(--display)}
+.deg span{display:block;margin-top:6px;font-size:14.5px;color:var(--mute)}
+@media(max-width:800px){.cred .wrap{grid-template-columns:1fr;gap:28px}.cred{padding:56px 0}}@media(max-width:480px){.deg{grid-template-columns:1fr}}
+</style>
+<section class="cred">
+  <div class="wrap">
+    <div><div class="eyebrow">Credentials</div><h2>Trained in the lab and in the law library.</h2></div>
+    <div class="deg">
+      <div><b>JD, Environmental Law</b><span>UC Berkeley School of Law, 2005</span></div>
+      <div><b>PhD, Marine Biology</b><span>Scripps Institution of Oceanography, UC San Diego, 2002</span></div>
+      <div><b>BS, Zoology</b><span>Texas A&amp;M University, summa cum laude, 1996</span></div>
+      <div><b>Research Associate</b><span>Law of the Sea Institute, UC Berkeley, 2002–2005</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT + FOOTER -->
+<style>
+.contact{background:var(--deep);color:#EAF1EE;padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
+.contact h2{font-size:clamp(34px,4.4vw,56px);color:#F6F2E7;margin-top:16px}
+.contact p{margin:18px 0 0;max-width:30em;color:#CDE0DB}
+.card{border:1px solid rgba(255,255,255,.28);padding:28px}
+.card dt{font:600 11.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--brass-lt)}
+.card dd{margin:8px 0 22px;font:500 24px/1.2 var(--display);word-break:break-word}
+.card dd:last-child{margin-bottom:0}.card a{text-decoration:none;border-bottom:1px solid var(--glass)}.card a:hover{border-color:#fff}
+footer{background:var(--ink);color:#8FA6A6;font-size:13.5px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+footer .b{display:flex;align-items:center;gap:10px;color:#C7D3CF}footer svg{width:26px;height:26px;color:#C9A56B}
+@media(max-width:800px){.contact .wrap{grid-template-columns:1fr;gap:32px}.contact{padding:56px 0}}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div><div class="eyebrow" style="color:var(--brass-lt)">Contact</div><h2>Bring the hard question.</h2>
+      <p>Tell Kathryn what you are trying to protect, build or fund.</p></div>
+    <dl class="card" style="margin:0">
+      <dt>Email</dt><dd><a href="mailto:kmengerink@gmail.com">kmengerink@gmail.com</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kathrynmengerink-jd-phd-aa3564a" target="_blank" rel="noopener">Kathryn Mengerink, JD, PhD</a></dd>
+      <dt>Based in</dt><dd>San Diego, California</dd>
+    </dl>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span class="b"><svg aria-hidden="true"><use href="#mark"/></svg>BlueLife Consulting</span>
+    <span>Science, law and policy for a living planet · © 2026</span>
+  </div>
+</footer>
+</body>
+</html>
